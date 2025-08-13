@@ -1,0 +1,15 @@
+
+:root{--bg:#121212;--panel:#181818;--muted:#b3b3b3;--accent:#1db954}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:#fff}
+.app{display:flex;min-height:100vh}
+.sidebar{width:220px;padding:20px;background:linear-gradient(180deg,#0f0f0f,#141414)}
+.sidebar .logo{color:var(--accent);font-weight:700;margin-bottom:12px}
+.sidebar nav a{display:block;color:var(--muted);text-decoration:none;margin:8px 0}
+.main{flex:1;padding:24px}
+.card{background:var(--panel);padding:16px;border-radius:10px;margin-bottom:12px}
+.player{display:flex;gap:12px;align-items:center}
+.album{width:120px;height:120px;background:#222;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.controls button{margin-right:8px}
+.progress{height:8px;background:#333;border-radius:6px;overflow:hidden}
+.progress > div{height:100%;background:var(--accent);width:0}
